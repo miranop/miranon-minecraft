@@ -1,0 +1,13 @@
+name = "miranonModPack"
+author = "miranon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "606c1dc88a89f19c7bb26f19dd2c6194c7e3f94eb2ea0e1b8c4e948dd3a0d316"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
