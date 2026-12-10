@@ -1,0 +1,13 @@
+name = "SlashBlade:Resharped"
+filename = "SlashBladeResharped-2.2.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8T53F0sy/versions/uXPc64zC/SlashBladeResharped-2.2.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "9cadc117bde53c4c72790d6eb6401e32cac1ba0ce8eb424613ff9362e2c39111e734191d5105820f166779f3051ebca598bb16313fa86dc79c27612938f8b05b"
+
+[update]
+[update.modrinth]
+mod-id = "8T53F0sy"
+version = "uXPc64zC"
